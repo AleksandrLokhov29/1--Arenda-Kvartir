@@ -40,23 +40,23 @@
     <languageCode>ru</languageCode>
   </languages>
   <subsystems>Subsystem.Аренда</subsystems>
-  <subsystems>Subsystem.НСИ</subsystems>
   <subsystems>Subsystem.Настройки</subsystems>
-  <roles>Role.ПолныеПрава</roles>
-  <roles>Role.ЗапускТонкогоКлиента</roles>
-  <roles>Role.ЗапускВебКлиента</roles>
-  <roles>Role.ЗапускМобильногоКлиента</roles>
-  <roles>Role.СохранениеДанныхВывод</roles>
+  <subsystems>Subsystem.НСИ</subsystems>
   <roles>Role.ДобавлениеИзменениеДокументовСдачиВАренду</roles>
   <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
+  <roles>Role.ЗапускВебКлиента</roles>
+  <roles>Role.ЗапускМобильногоКлиента</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.СохранениеДанныхВывод</roles>
   <roles>Role.ЧтениеНСИ</roles>
   <functionalOptions>FunctionalOption.ПоказыватьКвартиры</functionalOptions>
   <constants>Constant.УчетПоКвартирам</constants>
-  <catalogs>Catalog.Клиенты</catalogs>
-  <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Договоры</catalogs>
-  <documents>Document.СдачаВАренду</documents>
+  <catalogs>Catalog.Квартиры</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
   <documents>Document.ПродлениеАренды</documents>
+  <documents>Document.СдачаВАренду</documents>
   <enums>Enum.ВидыДоговоров</enums>
   <reports>Report.Аренда</reports>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
