@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c0e9b6f2-3436-45a6-939c-f72934eceabc">
+  <producedTypes>
+    <managerType typeId="8301b535-45b7-468b-82ce-cdc8204c144c" valueTypeId="387fd8fb-8777-410d-a0fa-7c6595338f99"/>
+    <valueManagerType typeId="f799e3c9-2689-43e0-8268-25690bda25af" valueTypeId="66942532-8873-4c4d-95ae-e4a6f3b3e67b"/>
+    <valueKeyType typeId="5c346899-5fa1-46ed-84c8-f45a15209ca6" valueTypeId="020f3aef-2573-4148-9d7d-9c19bc8ee2db"/>
+  </producedTypes>
+  <name>УчетПоКвартирам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет по квартирам</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

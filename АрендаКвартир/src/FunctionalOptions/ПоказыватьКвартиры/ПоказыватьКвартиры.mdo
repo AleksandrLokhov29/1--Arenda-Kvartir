@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f4058d5c-6bed-440a-904c-2c9a6dda0a9f">
+  <name>ПоказыватьКвартиры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать квартиры</value>
+  </synonym>
+  <location>Constant.УчетПоКвартирам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Квартиры</content>
+</mdclass:FunctionalOption>

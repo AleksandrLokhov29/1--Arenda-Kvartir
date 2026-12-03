@@ -39,11 +39,24 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
-  <catalogs>Catalog.Договоры</catalogs>
-  <catalogs>Catalog.Квартиры</catalogs>
+  <subsystems>Subsystem.Аренда</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <subsystems>Subsystem.Настройки</subsystems>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
+  <roles>Role.ЗапускВебКлиента</roles>
+  <roles>Role.ЗапускМобильногоКлиента</roles>
+  <roles>Role.СохранениеДанныхВывод</roles>
+  <roles>Role.ДобавлениеИзменениеДокументовСдачиВАренду</roles>
+  <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
+  <roles>Role.ЧтениеНСИ</roles>
+  <functionalOptions>FunctionalOption.ПоказыватьКвартиры</functionalOptions>
+  <constants>Constant.УчетПоКвартирам</constants>
   <catalogs>Catalog.Клиенты</catalogs>
-  <documents>Document.ПродлениеАренды</documents>
+  <catalogs>Catalog.Квартиры</catalogs>
+  <catalogs>Catalog.Договоры</catalogs>
   <documents>Document.СдачаВАренду</documents>
+  <documents>Document.ПродлениеАренды</documents>
   <enums>Enum.ВидыДоговоров</enums>
   <reports>Report.Аренда</reports>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
