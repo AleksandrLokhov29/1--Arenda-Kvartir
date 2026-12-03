@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e6a1702-4014-4e50-84ef-206ae93d3f83">
+  <producedTypes>
+    <selectionType typeId="d895d902-2fe4-47b5-bd26-3424be9d11bf" valueTypeId="c732d631-d398-4c61-811c-8ef2c2347ad3"/>
+    <listType typeId="9c20674e-f4d5-45e4-9c16-02117a479e94" valueTypeId="a2bd2065-e567-4181-8bbd-a9c789e260f6"/>
+    <managerType typeId="ab26e803-809f-40c4-9c69-d606cc724d11" valueTypeId="dfc125cf-74ad-4bba-8800-1a93c787fca2"/>
+    <recordSetType typeId="d9370540-84e7-4708-bb1b-a1503a0f44b1" valueTypeId="6813fc6f-bc23-4cc9-8883-6354cd84c361"/>
+    <recordKeyType typeId="17a7908d-a282-4877-9d53-2136792d7e16" valueTypeId="f313e357-5bb1-4da4-9b12-b1bb4d9c9a54"/>
+    <recordType typeId="2775351b-bdd3-433b-9fc6-4e4489a1211c" valueTypeId="920c5cf8-833b-4417-8a14-91737a480b86"/>
+  </producedTypes>
+  <name>Продажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="766b7176-ff8e-4175-b6f1-7b36d60d2d89">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="02647784-ce10-48ae-b214-49e337b7ab8d">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="f35cc3d7-7efc-46d9-ad1f-ad2c2e4351d9">
+    <name>Договор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Договоры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="97f734c8-89b6-40ea-80ea-ecde5b6cfd61">
+    <name>Квартира</name>
+    <synonym>
+      <key>ru</key>
+      <value>Квартира</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Квартиры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

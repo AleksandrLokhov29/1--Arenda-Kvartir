@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9b2b063e-e698-4bd2-898b-6c1b276e39ed">
+  <producedTypes>
+    <refType typeId="56376f35-2d68-4563-abba-c1f399974f6c" valueTypeId="2495ddc7-7e1b-482b-a74a-dcd5ccc9ed2b"/>
+    <listType typeId="820863cd-8830-4363-9c10-fab76d46a173" valueTypeId="54129dcf-25b3-4e79-8ad4-c4e4b8c5b232"/>
+    <managerType typeId="eb100e33-932a-4e0d-b9d0-65dcb2ba9b6a" valueTypeId="f64713a8-3b5a-4594-b633-66713da0b4dc"/>
+  </producedTypes>
+  <name>ВидыДоговоров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды договоров</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1fc9a86c-e78d-4848-af9e-44fd08bd31a6">
+    <name>СПокупателем</name>
+    <synonym>
+      <key>ru</key>
+      <value>С покупателем</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="376ebc3a-d277-432f-a85c-baff951990e1">
+    <name>ССобственником</name>
+    <synonym>
+      <key>ru</key>
+      <value>С собственником</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
