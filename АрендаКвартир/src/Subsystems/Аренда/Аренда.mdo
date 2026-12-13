@@ -7,11 +7,6 @@
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
-  <content>Document.СдачаВАренду</content>
-  <content>Document.ПродлениеАренды</content>
-  <content>Catalog.Квартиры</content>
-  <content>Catalog.Клиенты</content>
-  <content>Catalog.Договоры</content>
   <content>AccumulationRegister.Продажи</content>
   <content>Report.Аренда</content>
   <subsystems>Документы</subsystems>

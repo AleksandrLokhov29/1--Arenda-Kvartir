@@ -40,24 +40,28 @@
     <languageCode>ru</languageCode>
   </languages>
   <subsystems>Subsystem.Аренда</subsystems>
-  <subsystems>Subsystem.Настройки</subsystems>
   <subsystems>Subsystem.НСИ</subsystems>
-  <roles>Role.ДобавлениеИзменениеДокументовСдачиВАренду</roles>
-  <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
+  <subsystems>Subsystem.Настройки</subsystems>
+  <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
   <roles>Role.ЗапускВебКлиента</roles>
   <roles>Role.ЗапускМобильногоКлиента</roles>
-  <roles>Role.ЗапускТонкогоКлиента</roles>
-  <roles>Role.ПолныеПрава</roles>
   <roles>Role.СохранениеДанныхВывод</roles>
+  <roles>Role.ДобавлениеИзменениеДокументовСдачиВАренду</roles>
+  <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
   <roles>Role.ЧтениеНСИ</roles>
+  <commonModules>CommonModule.Пользователи</commonModules>
   <functionalOptions>FunctionalOption.ПоказыватьКвартиры</functionalOptions>
   <constants>Constant.УчетПоКвартирам</constants>
-  <catalogs>Catalog.Договоры</catalogs>
-  <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Клиенты</catalogs>
-  <documents>Document.ПродлениеАренды</documents>
+  <catalogs>Catalog.Квартиры</catalogs>
+  <catalogs>Catalog.Договоры</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.СдачаВАренду</documents>
+  <documents>Document.ПродлениеАренды</documents>
   <enums>Enum.ВидыДоговоров</enums>
+  <enums>Enum.Должности</enums>
   <reports>Report.Аренда</reports>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
 </mdclass:Configuration>

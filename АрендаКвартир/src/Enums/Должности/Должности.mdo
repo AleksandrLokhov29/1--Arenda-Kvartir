@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8612eea9-298d-4a10-ae5b-637ba7a3e5ae">
+  <producedTypes>
+    <refType typeId="834beaef-00d3-46b4-824c-dba3a4182102" valueTypeId="52d7d678-c7ef-4228-a398-729f7573dd93"/>
+    <listType typeId="adb2f78a-2eed-402e-ace2-088c1afac053" valueTypeId="944183c4-6487-4654-988f-a22210bbaa45"/>
+    <managerType typeId="c184f0ae-8fd9-4f04-a2f0-b064206d271c" valueTypeId="21880275-d9d7-4887-85b7-f89ef0080ddf"/>
+  </producedTypes>
+  <name>Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="46646994-7c01-4fd7-a923-f2bd3438ac16">
+    <name>Администратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bea76f7f-12d8-4c06-8c27-51e76cb1a2b0">
+    <name>МенеджерПоАренде</name>
+    <synonym>
+      <key>ru</key>
+      <value>Менеджер по аренде</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0ad5b867-d06a-4871-95f4-2c2b78cb1a26">
+    <name>Наблюдатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наблюдатель</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d219096c-a16c-46db-b482-2f6552afdf1f">
+    <name>Директор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Директор</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
