@@ -161,4 +161,27 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <templates uuid="631d997c-152f-466d-9a69-a2f8e8b2b0ca">
+    <name>ПечатьДокументаСдачаВАренду</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать документа сдача в аренду</value>
+    </synonym>
+  </templates>
+  <commands uuid="27b62988-4d1b-4aa7-a954-e18874d96995">
+    <name>ПечатьДокументаСдачаВАренду</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распечатать Документ</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.СдачаВАренду</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.Print</picture>
+    </picture>
+  </commands>
 </mdclass:Document>

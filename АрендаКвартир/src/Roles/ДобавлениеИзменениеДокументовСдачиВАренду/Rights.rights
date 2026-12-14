@@ -197,6 +197,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.СдачаВАренду.Command.ПечатьДокументаСдачаВАренду</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.Аренда</name>
 		<right>
 			<name>Use</name>
