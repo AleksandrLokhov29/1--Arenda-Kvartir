@@ -59,12 +59,16 @@
   <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Договоры</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
-  <documents>Document.СдачаВАренду</documents>
+  <documents>Document.ПоступлениеНаРасчетныйСчет</documents>
   <documents>Document.ПродлениеАренды</documents>
+  <documents>Document.СдачаВАренду</documents>
+  <documents>Document.СписаниеСРасчетногоСчёта</documents>
   <documents>Document.УстановкаСтоимостиАренды</documents>
   <enums>Enum.ВидыДоговоров</enums>
   <enums>Enum.Должности</enums>
   <reports>Report.Аренда</reports>
   <informationRegisters>InformationRegister.СтоимостьАренды</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСОбственниками</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателями</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
 </mdclass:Configuration>

@@ -9,5 +9,7 @@
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>Document.СдачаВАренду</content>
   <content>Document.ПродлениеАренды</content>
+  <content>Document.ПоступлениеНаРасчетныйСчет</content>
+  <content>Document.СписаниеСРасчетногоСчёта</content>
   <parentSubsystem>Subsystem.Аренда</parentSubsystem>
 </mdclass:Subsystem>

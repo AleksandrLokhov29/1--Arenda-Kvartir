@@ -307,19 +307,19 @@
     </extInfo>
   </items>
   <items xsi:type="form:FormField">
-    <name>ДоговорЦенаЗаСутки</name>
-    <id>63</id>
+    <name>ЦенаЗаСутки</name>
+    <id>87</id>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
       <common>true</common>
     </userVisible>
     <dataPath xsi:type="form:DataPath">
-      <segments>ЦенаЗаСутки</segments>
+      <segments>Объект.ЦенаЗаСутки</segments>
     </dataPath>
     <extendedTooltip>
-      <name>ДоговорЦенаЗаСуткиРасширеннаяПодсказка</name>
-      <id>65</id>
+      <name>ЦенаЗаСуткиРасширеннаяПодсказка</name>
+      <id>89</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -328,12 +328,11 @@
       </extInfo>
     </extendedTooltip>
     <contextMenu>
-      <name>ДоговорЦенаЗаСуткиКонтекстноеМеню</name>
-      <id>64</id>
+      <name>ЦенаЗаСуткиКонтекстноеМеню</name>
+      <id>88</id>
       <autoFill>true</autoFill>
     </contextMenu>
     <type>InputField</type>
-    <readOnly>true</readOnly>
     <editMode>Enter</editMode>
     <showInHeader>true</showInHeader>
     <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -466,27 +465,6 @@
     </notDefaultUseAlwaysAttributes>
     <main>true</main>
     <savedData>true</savedData>
-  </attributes>
-  <attributes>
-    <name>ЦенаЗаСутки</name>
-    <title>
-      <key>ru</key>
-      <value>Цена за сутки</value>
-    </title>
-    <id>2</id>
-    <valueType>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>15</precision>
-        <scale>2</scale>
-      </numberQualifiers>
-    </valueType>
-    <view>
-      <common>true</common>
-    </view>
-    <edit>
-      <common>true</common>
-    </edit>
   </attributes>
   <commandInterface>
     <navigationPanel/>
