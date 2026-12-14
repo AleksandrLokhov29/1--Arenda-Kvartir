@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b104c10b-e537-471c-9fad-81949a3ad77b">
+  <producedTypes>
+    <objectType typeId="735fe5f9-d13a-46fe-aec5-a78ac1bb898c" valueTypeId="6910f447-8e54-4d28-84f8-d93700e0cea6"/>
+    <managerType typeId="c054f5bb-20a5-48b5-8742-9ff59abb0823" valueTypeId="40b5d987-af6c-4a31-8537-e114dc9bbd83"/>
+  </producedTypes>
+  <name>АктСверкиПоДоговору</name>
+  <synonym>
+    <key>ru</key>
+    <value>Акт сверки по договору</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АктСверкиПоДоговору.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="f1d44c59-8b0d-4f70-8d57-e1433f75b4ab">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

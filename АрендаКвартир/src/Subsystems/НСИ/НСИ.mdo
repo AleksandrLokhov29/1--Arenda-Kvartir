@@ -11,4 +11,8 @@
   <content>Catalog.Договоры</content>
   <content>Catalog.Квартиры</content>
   <content>Document.УстановкаСтоимостиАренды</content>
+  <content>Catalog.СтатьиРасходов</content>
+  <content>Document.КосвенныеРасходы</content>
+  <content>Report.ЧистаяПрибыльАренда</content>
+  <content>Report.АктСверкиПоДоговору</content>
 </mdclass:Subsystem>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16d550f5-dca3-46b4-b210-ae1d82a97946">
+  <producedTypes>
+    <objectType typeId="fd58977a-6d65-4936-9b46-1e25f98aac78" valueTypeId="0bbeac87-2a7e-4dc3-902e-7c7094596e2f"/>
+    <refType typeId="612e6299-0cb8-4c83-a7d0-cd610a380391" valueTypeId="0c9700cb-c72f-4dfa-bc96-e5fbdfaafa73"/>
+    <selectionType typeId="9ce6d352-a58b-458f-a16f-8a93c6472f74" valueTypeId="731ae185-85aa-4764-bfdd-5b4f1dc9d8ed"/>
+    <listType typeId="7f0c3d13-f05a-408f-9765-64fe435fbaa6" valueTypeId="d54b6971-ef9f-4e19-a709-d232b9826192"/>
+    <managerType typeId="f807c5e0-c303-40e5-89c7-56b41e384340" valueTypeId="9141e727-45c6-49fc-a196-ea06bcc0dd2f"/>
+  </producedTypes>
+  <name>СтатьиРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиРасходов.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтатьиРасходов.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Статья расходов</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статьи расходов</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СтатьиРасходов.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.СтатьиРасходов.Form.ФормаСписка</defaultListForm>
+  <forms uuid="de781e39-4fde-4ba0-a8b3-1745fc44bc35">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b900da2b-ae03-45a9-b3b9-bb77dfa77eee">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

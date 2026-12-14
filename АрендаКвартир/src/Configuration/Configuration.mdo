@@ -55,10 +55,12 @@
   <commonModules>CommonModule.РаботаСЦенами</commonModules>
   <functionalOptions>FunctionalOption.ПоказыватьКвартиры</functionalOptions>
   <constants>Constant.УчетПоКвартирам</constants>
-  <catalogs>Catalog.Клиенты</catalogs>
-  <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Договоры</catalogs>
+  <catalogs>Catalog.Квартиры</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.СтатьиРасходов</catalogs>
+  <documents>Document.КосвенныеРасходы</documents>
   <documents>Document.ПоступлениеНаРасчетныйСчет</documents>
   <documents>Document.ПродлениеАренды</documents>
   <documents>Document.СдачаВАренду</documents>
@@ -66,9 +68,12 @@
   <documents>Document.УстановкаСтоимостиАренды</documents>
   <enums>Enum.ВидыДоговоров</enums>
   <enums>Enum.Должности</enums>
+  <reports>Report.АктСверкиПоДоговору</reports>
   <reports>Report.Аренда</reports>
+  <reports>Report.ЧистаяПрибыльАренда</reports>
   <informationRegisters>InformationRegister.СтоимостьАренды</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСОбственниками</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателями</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.КосвенныеРасходы</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
 </mdclass:Configuration>

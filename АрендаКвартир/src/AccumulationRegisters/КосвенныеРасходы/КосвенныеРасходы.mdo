@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd6721f7-75ee-48e3-ad16-b8d7f20f8ea2">
+  <producedTypes>
+    <selectionType typeId="c0f702ba-e6ab-4716-bf05-90e25b0e779b" valueTypeId="86d4157e-ef71-4721-8b4c-46871da31c8c"/>
+    <listType typeId="61805d5b-235d-4a58-a8bc-d69ade9b1b21" valueTypeId="e9965c8e-d0c4-464f-930e-8362d6ac177f"/>
+    <managerType typeId="aaaef1bf-6afe-4b62-bb72-05818559dabe" valueTypeId="99b64542-a889-4b88-8744-7b4f83e02245"/>
+    <recordSetType typeId="5fbc30ed-7efa-4b8f-b580-226df927e087" valueTypeId="f3bc4456-b1f5-4848-9811-2da539ce0044"/>
+    <recordKeyType typeId="342a3e9c-6d6c-452c-acf3-4a4554ebde5d" valueTypeId="28cd36c0-1f30-414e-97ae-5f0f2b3dc65a"/>
+    <recordType typeId="e27a6bb0-6732-49b8-b100-ab0e70df4ef3" valueTypeId="a2991374-467b-4464-a6d4-c394f298571e"/>
+  </producedTypes>
+  <name>КосвенныеРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Косвенные расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="203a5e01-9f82-4933-978e-95dce61cd369">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="2801ff8f-302b-4478-a3c1-4eb338832705">
+    <name>СтатьяРасходов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья расходов</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

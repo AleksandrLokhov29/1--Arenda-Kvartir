@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ad5dc55-9995-49a8-807f-63c0913d21c2">
+  <producedTypes>
+    <objectType typeId="05e45818-f452-4ecf-846e-639b592ef173" valueTypeId="db62c476-5a2a-4db0-8ce1-6fcdfcde9666"/>
+    <refType typeId="f38caeb3-65ca-4972-96a7-3e7ddfec5597" valueTypeId="c342b207-33f9-46fa-bf01-4745dd35f367"/>
+    <selectionType typeId="8e91b7e6-b5b7-4737-a70d-36f933b3eb1f" valueTypeId="e697550e-4df2-43c0-917a-640ce4781ed6"/>
+    <listType typeId="f8a02fe1-98c4-4af0-8fca-5d93509992d1" valueTypeId="c887f716-5090-484e-a9f4-da4957031949"/>
+    <managerType typeId="6a660b7f-8a6d-4590-8afe-ac9e02f64e15" valueTypeId="e0d1d6c9-6e0b-48eb-8010-43dfdf9d8901"/>
+  </producedTypes>
+  <name>КосвенныеРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Косвенные расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КосвенныеРасходы.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Косвенные расходы</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.КосвенныеРасходы.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.КосвенныеРасходы.Form.ФормаСписка</defaultListForm>
+  <registerRecords>AccumulationRegister.КосвенныеРасходы</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="ca301869-73e7-4bbd-9fce-cd4b552b6dd3">
+    <name>Месяц</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="28d7004e-c834-4036-81e6-8e3b4c6db5b2">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="594d8551-c820-4292-abb6-db88dd750760">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="edd56851-c8fb-43c7-97fd-ab1437d66f7b">
+    <producedTypes>
+      <objectType typeId="e73ec66b-624e-45b4-8bc1-10354165ed43" valueTypeId="e7b07dc6-4842-4d68-9018-7e515f66b323"/>
+      <rowType typeId="43b9d75e-5100-484d-8888-b6e738188f84" valueTypeId="0d674487-932c-47fd-ba70-716d0032fd9c"/>
+    </producedTypes>
+    <name>СписокРасходов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список расходов</value>
+    </synonym>
+    <attributes uuid="f690eabb-3280-4e87-b98b-53eafe332360">
+      <name>СтатьяРасходов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статья расходов</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СтатьиРасходов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="dd2ed09e-0e90-49c0-9a50-9a1ad8e1b5b6">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
