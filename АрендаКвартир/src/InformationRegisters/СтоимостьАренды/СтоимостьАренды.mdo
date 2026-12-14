@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81f8612f-e109-45fe-a53b-3c001bffe02c">
+  <producedTypes>
+    <selectionType typeId="922be7cf-f201-4279-ba81-a44fe1f0538b" valueTypeId="e54182a5-1512-4cbf-8eb3-d6f075fa49b4"/>
+    <listType typeId="b6f34102-5b2d-443b-882a-b3fa75a1af12" valueTypeId="38ea147a-ef61-4544-9f2d-08ee5b091f16"/>
+    <managerType typeId="38ef6449-d6f4-4043-b860-c8d4adccc7c0" valueTypeId="1f9b265a-156b-4b1b-843f-219f1cc100d8"/>
+    <recordSetType typeId="2b2cbf33-9051-454d-9dcc-d934925f242e" valueTypeId="bbbd3f24-1278-4f88-9022-aaf29f4f0564"/>
+    <recordKeyType typeId="ac492c62-fb9b-4c1d-a54a-5fdc49ccda61" valueTypeId="6f65effc-98f9-4dc3-81f1-a491cbc43935"/>
+    <recordType typeId="84be502f-6419-4ee3-aee4-e79563b8bbc5" valueTypeId="f7c86f48-8f7c-4775-a8b2-bcc76614b340"/>
+    <recordManagerType typeId="430fce1c-da1b-4f5e-a48c-3d3b889e5d2d" valueTypeId="97fa6c16-7ef2-408a-918c-5ed2f80108e9"/>
+  </producedTypes>
+  <name>СтоимостьАренды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Стоимость аренды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="437192a4-486c-4e9e-81a6-94479f84a960">
+    <name>ЦенаЗаСутки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена за сутки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="da27c113-ca96-405a-80ff-48311acf3aee">
+    <name>Квартира</name>
+    <synonym>
+      <key>ru</key>
+      <value>Квартира</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Квартиры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

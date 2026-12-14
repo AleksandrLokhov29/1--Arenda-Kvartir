@@ -315,7 +315,7 @@
       <common>true</common>
     </userVisible>
     <dataPath xsi:type="form:DataPath">
-      <segments>Объект.Договор.ЦенаЗаСутки</segments>
+      <segments>ЦенаЗаСутки</segments>
     </dataPath>
     <extendedTooltip>
       <name>ДоговорЦенаЗаСуткиРасширеннаяПодсказка</name>
@@ -466,6 +466,27 @@
     </notDefaultUseAlwaysAttributes>
     <main>true</main>
     <savedData>true</savedData>
+  </attributes>
+  <attributes>
+    <name>ЦенаЗаСутки</name>
+    <title>
+      <key>ru</key>
+      <value>Цена за сутки</value>
+    </title>
+    <id>2</id>
+    <valueType>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
   </attributes>
   <commandInterface>
     <navigationPanel/>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d0cdb237-bd2c-485e-a328-c805414f1c70">
+  <producedTypes>
+    <objectType typeId="41b77610-9c23-4fc0-99c4-e28443834151" valueTypeId="1ebb41c3-9e28-4f9e-a930-2ec04eb87c06"/>
+    <refType typeId="43c91ffb-ca9f-48e2-8a90-8365ecad4820" valueTypeId="8e57a316-5c41-4177-a853-a208b8f2c5e8"/>
+    <selectionType typeId="8be24821-45fc-4e09-8024-0b9bb1a87c91" valueTypeId="f8e49af1-7683-4fe2-ab5c-7c7a32a3d33b"/>
+    <listType typeId="4921aab4-1ebe-4766-b5b4-8648895a855a" valueTypeId="fb9d9275-51c9-46af-96c3-1e59a73774f0"/>
+    <managerType typeId="828315d0-79db-4110-94d2-0d286f858bfc" valueTypeId="c66a069d-f958-47cf-bb1c-5d4d73cb5a77"/>
+  </producedTypes>
+  <name>УстановкаСтоимостиАренды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка стоимости аренды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УстановкаСтоимостиАренды.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.УстановкаСтоимостиАренды.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>InformationRegister.СтоимостьАренды</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="26084d79-9bdf-47ff-b5d4-ab238ad4f902">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="27a70ed3-2e49-4bcf-87b8-4709b7566f37">
+    <producedTypes>
+      <objectType typeId="8b9b2955-266f-46d6-a5a0-9897b1479f7d" valueTypeId="cdd2dc98-cb46-460f-9602-b1814b5e2b4d"/>
+      <rowType typeId="50b7d9c8-0a4c-4048-a550-a2ddf2179db7" valueTypeId="18b3886d-74d6-427f-9963-ce5cad484292"/>
+    </producedTypes>
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <attributes uuid="707c28dd-cb54-4448-8948-35839af5c170">
+      <name>Квартира</name>
+      <synonym>
+        <key>ru</key>
+        <value>Квартира</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Квартиры</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a5b64570-4496-4557-8f1e-b8acee5adb55">
+      <name>ЦенаЗаСутки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена за сутки</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
