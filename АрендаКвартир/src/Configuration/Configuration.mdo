@@ -30,7 +30,7 @@
   <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
   <modalityUseMode>DontUse</modalityUseMode>
   <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
-  <compatibilityMode>8.5.1</compatibilityMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
   <languages uuid="5867b675-dfbe-40e8-9544-dc14706f05ab">
     <name>Русский</name>
     <synonym>
@@ -52,6 +52,7 @@
   <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
   <roles>Role.ЧтениеНСИ</roles>
   <commonModules>CommonModule.Пользователи</commonModules>
+  <commonModules>CommonModule.ПреобразованиеДанных</commonModules>
   <commonModules>CommonModule.РаботаСЦенами</commonModules>
   <functionalOptions>FunctionalOption.ПоказыватьКвартиры</functionalOptions>
   <constants>Constant.УчетПоКвартирам</constants>
@@ -71,6 +72,8 @@
   <reports>Report.АктСверкиПоДоговору</reports>
   <reports>Report.Аренда</reports>
   <reports>Report.ЧистаяПрибыльАренда</reports>
+  <dataProcessors>DataProcessor.ЗагрузкаДоговоровАрендыИзExcel</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSON</dataProcessors>
   <informationRegisters>InformationRegister.СтоимостьАренды</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСОбственниками</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателями</accumulationRegisters>

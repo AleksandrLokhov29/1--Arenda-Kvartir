@@ -15,4 +15,6 @@
   <content>Document.КосвенныеРасходы</content>
   <content>Report.ЧистаяПрибыльАренда</content>
   <content>Report.АктСверкиПоДоговору</content>
+  <content>DataProcessor.ЗагрузкаДоговоровАрендыИзExcel</content>
+  <content>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSON</content>
 </mdclass:Subsystem>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8176d293-4577-470a-ab7f-615b1d52904f">
+  <producedTypes>
+    <objectType typeId="e94f9ded-ed4b-4cbf-9fcf-89228b149b20" valueTypeId="dd8a7985-e738-4901-9181-b045cfdab505"/>
+    <managerType typeId="c7e94d03-c6d5-410e-92bc-f2159f847f53" valueTypeId="48b17e5a-4333-4a0e-a2af-73331415ea45"/>
+  </producedTypes>
+  <name>ЗагрузкаДоговоровАрендыИзExcel</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка договоров аренды из excel</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаДоговоровАрендыИзExcel.Form.Форма</defaultForm>
+  <forms uuid="cafc7ab5-bbb0-4f2c-bcca-f489690c9f56">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
