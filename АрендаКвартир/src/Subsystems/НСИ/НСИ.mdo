@@ -17,4 +17,5 @@
   <content>Report.АктСверкиПоДоговору</content>
   <content>DataProcessor.ЗагрузкаДоговоровАрендыИзExcel</content>
   <content>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSON</content>
+  <content>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSONФон</content>
 </mdclass:Subsystem>
