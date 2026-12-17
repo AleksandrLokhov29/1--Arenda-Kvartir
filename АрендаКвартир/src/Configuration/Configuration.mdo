@@ -43,13 +43,15 @@
   <subsystems>Subsystem.НСИ</subsystems>
   <subsystems>Subsystem.Настройки</subsystems>
   <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
-  <roles>Role.ПолныеПрава</roles>
-  <roles>Role.ЗапускТонкогоКлиента</roles>
-  <roles>Role.ЗапускВебКлиента</roles>
-  <roles>Role.ЗапускМобильногоКлиента</roles>
-  <roles>Role.СохранениеДанныхВывод</roles>
+  <roles>Role.Бухгалтер</roles>
   <roles>Role.ДобавлениеИзменениеДокументовСдачиВАренду</roles>
   <roles>Role.ДобавлениеИзменениеСправочниковАренды</roles>
+  <roles>Role.ЗапускВебКлиента</roles>
+  <roles>Role.ЗапускМобильногоКлиента</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.Руководитель</roles>
+  <roles>Role.СохранениеДанныхВывод</roles>
   <roles>Role.ЧтениеНСИ</roles>
   <commonModules>CommonModule.ЗагрузкаКосвенныхРасходовJSON</commonModules>
   <commonModules>CommonModule.Пользователи</commonModules>
